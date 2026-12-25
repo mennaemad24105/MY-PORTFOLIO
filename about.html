@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menna Emad | Professional Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+        }
+    </script>
+
+    <style>
+        :root {
+            --bg-color: #ffffff;
+            --text-color: #1f2937;
+            --nav-bg: #ffffff;
+            --accent-color: #2563eb;
+        }
+
+        .dark {
+            --bg-color: #030712;
+            --text-color: #f3f4f6;
+            --nav-bg: #111827;
+            --accent-color: #3b82f6;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            transition: all 0.3s ease;
+            font-family: 'Inter', sans-serif;
+        }
+
+        nav {
+            background-color: var(--nav-bg);
+            border-bottom: 1px solid rgba(156, 163, 175, 0.2);
+        }
+
+        .btn-main {
+            background: var(--accent-color);
+            color: white !important;
+            padding: 10px 24px;
+            border-radius: 12px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .btn-main:hover {
+            transform: scale(1.05);
+            opacity: 0.9;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="sticky top-0 z-50 backdrop-blur-md">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-black tracking-tighter uppercase">
+                Portfolio
+            </div>
+            <ul class="hidden md:flex space-x-8 font-medium">
+                <li><a href="index.html" class="hover:text-blue-500 transition">Home</a></li>
+                <li><a href="about.html" class="hover:text-blue-500 transition">About</a></li>
+                <li><a href="services.html" class="hover:text-blue-500 transition">Services</a></li>
+                <li><a href="contact.html" class="hover:text-blue-500 transition">Contact</a></li>
+            </ul>
+            <div class="flex items-center space-x-4">
+                <button id="theme-toggle"
+                    class="p-2 rounded-xl bg-gray-100 dark:bg-gray-800 text-xl transition-all hover:rotate-12">
+                    <i class="fas fa-sun"></i>
+                </button>
+                <a href="contact.html"
+                    class="hidden sm:block bg-blue-600 hover:bg-blue-700 text-white px-6 py-2.5 rounded-full font-bold transition shadow-lg shadow-blue-500/20 text-sm">Get
+                    In Touch</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="py-20 bg-gray-50 dark:bg-gray-950 font-sans">
+        <div class="container mx-auto px-4">
+
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-extrabold text-gray-900 dark:text-white mb-4">My Creative <span
+                        class="text-blue-600">Projects</span></h2>
+                <p class="text-gray-500 dark:text-gray-400">Now we will showcase some projects uploaded to GitHub and
+                    Mostaql.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <div
+                    class="group bg-white dark:bg-gray-900 rounded-3xl p-6 border border-gray-100 dark:border-gray-800 transition-all duration-500 hover:shadow-2xl hover:-translate-y-2">
+                    <div class="flex justify-between mb-6">
+                        <div class="p-3 bg-blue-50 text-blue-600 rounded-2xl"><i class="fab fa-github text-2xl"></i>
+                        </div>
+                        <span
+                            class="text-[10px] font-bold py-1 px-3 bg-blue-100 text-blue-700 rounded-full uppercase">tech
+                            news</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2 text-right">tech news portal Project
+                    </h3>
+                    <div class="flex items-center gap-3 mt-6">
+                        <a href="https://github.com/mennaemad24105/tech_news_portal" target="_blank"
+                            rel="noopener noreferrer"
+                            class="flex-1 text-center py-2.5 bg-blue-600 text-white text-sm font-semibold rounded-xl hover:bg-blue-700 transition-all">View
+                            Code</a>
+                        <a href="https://github.com/mennaemad24105/tech_news_portal/archive/refs/heads/main.zip"
+                            class="p-2.5 bg-gray-100 dark:bg-gray-800 text-gray-600 rounded-xl" title="Download ZIP"><i
+                                class="fas fa-download"></i></a>
+                    </div>
+                </div>
+
+                <div
+                    class="group bg-white dark:bg-gray-900 rounded-3xl p-6 border border-gray-100 dark:border-gray-800 transition-all duration-500 hover:shadow-2xl hover:-translate-y-2">
+                    <div class="flex justify-between mb-6">
+                        <div class="p-3 bg-emerald-50 text-emerald-600 rounded-2xl"><i
+                                class="fab fa-github text-2xl"></i></div>
+                        <span
+                            class="text-[10px] font-bold py-1 px-3 bg-emerald-100 text-emerald-700 rounded-full uppercase">eco
+                            scan</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2 text-right">eco scan</h3>
+                    <div class="flex items-center gap-3 mt-6">
+                        <a href="https://mennaemad24105.github.io/eco-scan/" target="_blank" rel="noopener noreferrer"
+                            class="flex-1 text-center py-2.5 bg-emerald-600 text-white text-sm font-semibold rounded-xl hover:bg-emerald-700 transition-all">View
+                            Code</a>
+                        <a href="https://github.com/mennaemad24105/eco-scan/archive/refs/heads/main.zip"
+                            class="p-2.5 bg-gray-100 dark:bg-gray-800 text-gray-600 rounded-xl"><i
+                                class="fas fa-download"></i></a>
+                    </div>
+                </div>
+
+                <div
+                    class="group bg-white dark:bg-gray-900 rounded-3xl p-6 border border-gray-100 dark:border-gray-800 transition-all duration-500 hover:shadow-2xl hover:-translate-y-2">
+                    <div class="flex justify-between mb-6">
+                        <div class="p-3 bg-purple-50 text-purple-600 rounded-2xl"><i
+                                class="fas fa-laptop-code text-2xl"></i></div>
+                        <span
+                            class="text-[10px] font-bold py-1 px-3 bg-purple-100 text-purple-700 rounded-full uppercase">love</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2 text-right">Love Gift</h3>
+                    <div class="flex items-center gap-3 mt-6">
+                        <a href="https://github.com/mennaemad24105/A-love-gift" target="_blank"
+                            rel="noopener noreferrer"
+                            class="flex-1 text-center py-2.5 bg-purple-600 text-white text-sm font-semibold rounded-xl hover:bg-purple-700 transition-all">View
+                            Code</a>
+                        <a href="https://github.com/mennaemad24105/A-love-gift/archive/refs/heads/main.zip"
+                            class="p-2.5 bg-gray-100 dark:bg-gray-800 text-gray-600 rounded-xl"><i
+                                class="fas fa-download"></i></a>
+                    </div>
+                </div>
+
+                <div
+                    class="group bg-white dark:bg-gray-900 rounded-3xl p-6 border border-gray-100 dark:border-gray-800 transition-all duration-500 hover:shadow-2xl hover:-translate-y-2">
+                    <div class="flex justify-between mb-6">
+                        <div class="p-3 bg-orange-50 text-orange-600 rounded-2xl"><i class="fab fa-github text-2xl"></i>
+                        </div>
+                        <span
+                            class="text-[10px] font-bold py-1 px-3 bg-orange-100 text-orange-700 rounded-full uppercase">Strict</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2 text-right">Strict Website</h3>
+                    <div class="flex items-center gap-3 mt-6">
+                        <a href="https://mennaemad24105.github.io/strict_website/" target="_blank"
+                            rel="noopener noreferrer"
+                            class="flex-1 text-center py-2.5 bg-orange-600 text-white text-sm font-semibold rounded-xl hover:bg-orange-700 transition-all">View
+                            Code</a>
+                        <a href="https://github.com/mennaemad24105/strict_website/archive/refs/heads/main.zip"
+                            class="p-2.5 bg-gray-100 dark:bg-gray-800 text-gray-600 rounded-xl"><i
+                                class="fas fa-download"></i></a>
+                    </div>
+                </div>
+
+                <div
+                    class="group bg-white dark:bg-gray-900 rounded-3xl p-6 border border-gray-100 dark:border-gray-800 transition-all duration-500 hover:shadow-2xl hover:-translate-y-2">
+                    <div class="flex justify-between mb-6">
+                        <div class="p-3 bg-cyan-50 text-cyan-600 rounded-2xl"><i class="fab fa-css3-alt text-2xl"></i>
+                        </div>
+                        <span
+                            class="text-[10px] font-bold py-1 px-3 bg-cyan-100 text-cyan-700 rounded-full uppercase">Food</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2 text-right">My Food</h3>
+                    <div class="flex items-center gap-3 mt-6">
+                        <a href="https://mennaemad24105.github.io/My-Food/" target="_blank" rel="noopener noreferrer"
+                            class="flex-1 text-center py-2.5 bg-cyan-600 text-white text-sm font-semibold rounded-xl hover:bg-cyan-700 transition-all">View
+                            Code</a>
+                        <a href="https://mennaemad24105.github.io/My-Food/archive/refs/heads/main.zip"
+                            class="p-2.5 bg-gray-100 dark:bg-gray-800 text-gray-600 rounded-xl"><i
+                                class="fas fa-download"></i></a>
+                    </div>
+                </div>
+
+                <div
+                    class="group bg-white dark:bg-gray-900 rounded-3xl p-6 border border-gray-100 dark:border-gray-800 transition-all duration-500 hover:shadow-2xl hover:-translate-y-2">
+                    <div class="flex justify-between mb-6">
+                        <div class="p-3 bg-rose-50 text-rose-600 rounded-2xl"><i class="fas fa-brain text-2xl"></i>
+                        </div>
+                        <span
+                            class="text-[10px] font-bold py-1 px-3 bg-rose-100 text-rose-700 rounded-full uppercase">egypt</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2 text-right">egypt tours</h3>
+                    <div class="flex items-center gap-3 mt-6">
+                        <a href="https://github.com/mennaemad24105/egypt_tours" target="_blank"
+                            rel="noopener noreferrer"
+                            class="flex-1 text-center py-2.5 bg-rose-600 text-white text-sm font-semibold rounded-xl hover:bg-rose-700 transition-all">View
+                            Code</a>
+                        <a href="https://github.com/mennaemad24105/egypt_tours/archive/refs/heads/main.zip"
+                            class="p-2.5 bg-gray-100 dark:bg-gray-800 text-gray-600 rounded-xl"><i
+                                class="fas fa-download"></i></a>
+                    </div>
+                </div>
+
+                <div
+                    class="group bg-white dark:bg-gray-900 rounded-3xl p-6 border border-gray-100 dark:border-gray-800 transition-all duration-500 hover:shadow-2xl hover:-translate-y-2">
+                    <div class="flex justify-between mb-6">
+                        <div class="p-3 bg-indigo-50 text-indigo-600 rounded-2xl"><i class="fas fa-code text-2xl"></i>
+                        </div>
+                        <span
+                            class="text-[10px] font-bold py-1 px-3 bg-indigo-100 text-indigo-700 rounded-full uppercase">APP</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2 text-right">MY APP</h3>
+                    <div class="flex items-center gap-3 mt-6">
+                        <a href="https://github.com/mennaemad24105/appexy" target="_blank" rel="noopener noreferrer"
+                            class="flex-1 text-center py-2.5 bg-indigo-600 text-white text-sm font-semibold rounded-xl hover:bg-indigo-700 transition-all">View
+                            Code</a>
+                        <a href="https://github.com/mennaemad24105/appexy/archive/refs/heads/main.zip"
+                            class="p-2.5 bg-gray-100 dark:bg-gray-800 text-gray-600 rounded-xl"><i
+                                class="fas fa-download"></i></a>
+                    </div>
+                </div>
+
+                <div
+                    class="group bg-white dark:bg-gray-900 rounded-3xl p-6 border border-gray-100 dark:border-gray-800 transition-all duration-500 hover:shadow-2xl hover:-translate-y-2">
+                    <div class="flex justify-between mb-6">
+                        <div class="p-3 bg-yellow-50 text-yellow-600 rounded-2xl"><i class="fas fa-star text-2xl"></i>
+                        </div>
+                        <span
+                            class="text-[10px] font-bold py-1 px-3 bg-yellow-100 text-yellow-700 rounded-full uppercase">furni
+                            auth</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2 text-right">furni auth</h3>
+                    <div class="flex items-center gap-3 mt-6">
+                        <a href="https://github.com/mennaemad24105/furni-auth" target="_blank" rel="noopener noreferrer"
+                            class="flex-1 text-center py-2.5 bg-yellow-600 text-white text-sm font-semibold rounded-xl hover:bg-yellow-700 transition-all">View
+                            Code</a>
+                        <a href="https://github.com/mennaemad24105/furni-auth/archive/refs/heads/main.zip"
+                            class="p-2.5 bg-gray-100 dark:bg-gray-800 text-gray-600 rounded-xl"><i
+                                class="fas fa-download"></i></a>
+                    </div>
+                </div>
+                <div
+                    class="group bg-white dark:bg-gray-900 rounded-3xl p-6 border border-gray-100 dark:border-gray-800 transition-all duration-500 hover:shadow-2xl hover:-translate-y-2">
+                    <div class="flex justify-between mb-6">
+                        <div class="p-3 bg-yellow-50 text-yellow-600 rounded-2xl"><i class="fas fa-star text-2xl"></i>
+                        </div>
+                        <span
+                            class="text-[10px] font-bold py-1 px-3 bg-yellow-100 text-yellow-700 rounded-full uppercase">shop</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2 text-right">small shop</h3>
+                    <div class="flex items-center gap-3 mt-6">
+                        <a href="https://github.com/mennaemad24105/small-shop" target="_blank" rel="noopener noreferrer"
+                            class="flex-1 text-center py-2.5 bg-yellow-600 text-white text-sm font-semibold rounded-xl hover:bg-yellow-700 transition-all">View
+                            Code</a>
+                        <a href="https://github.com/mennaemad24105/small-shop/archive/refs/heads/main.zip"
+                            class="p-2.5 bg-gray-100 dark:bg-gray-800 text-gray-600 rounded-xl"><i
+                                class="fas fa-download"></i></a>
+                    </div>
+                </div>
+                 <div
+                    class="group bg-white dark:bg-gray-900 rounded-3xl p-6 border border-gray-100 dark:border-gray-800 transition-all duration-500 hover:shadow-2xl hover:-translate-y-2">
+                    <div class="flex justify-between mb-6">
+                        <div class="p-3 bg-yellow-50 text-yellow-600 rounded-2xl"><i class="fas fa-star text-2xl"></i>
+                        </div>
+                        <span
+                            class="text-[10px] font-bold py-1 px-3 bg-yellow-100 text-yellow-700 rounded-full uppercase">said pasha</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2 text-right">said pasha</h3>
+                    <div class="flex items-center gap-3 mt-6">
+                        <a href="https://github.com/mennaemad24105/-" target="_blank" rel="noopener noreferrer"
+                            class="flex-1 text-center py-2.5 bg-yellow-600 text-white text-sm font-semibold rounded-xl hover:bg-yellow-700 transition-all">View
+                            Code</a>
+                        <a href="https://github.com/mennaemad24105/-/archive/refs/heads/main.zip"
+                            class="p-2.5 bg-gray-100 dark:bg-gray-800 text-gray-600 rounded-xl"><i
+                                class="fas fa-download"></i></a>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <script>
+        const themeToggle = document.getElementById('theme-toggle');
+        const htmlElement = document.documentElement;
+        const themeIcon = themeToggle.querySelector('i');
+
+        const savedTheme = localStorage.getItem('theme') || 'dark';
+        applyTheme(savedTheme);
+
+        themeToggle.addEventListener('click', () => {
+            const currentTheme = htmlElement.getAttribute('data-theme');
+            const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+            applyTheme(newTheme);
+        });
+
+        function applyTheme(theme) {
+            htmlElement.setAttribute('data-theme', theme);
+            localStorage.setItem('theme', theme);
+
+            if (theme === 'dark') {
+                htmlElement.classList.add('dark');
+                themeIcon.classList.replace('fa-moon', 'fa-sun');
+            } else {
+                htmlElement.classList.remove('dark');
+                themeIcon.classList.replace('fa-sun', 'fa-moon');
+            }
+        }
+    </script>
+    <script src="script.js"></script>
+</body>
+
+</html>

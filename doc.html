@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صفحة الروابط المختصرة</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .container {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            text-align: center;
+            width: 90%;
+            max-width: 400px;
+        }
+        h2 { color: #333; margin-bottom: 1.5rem; }
+        .link-card {
+            display: block;
+            text-decoration: none;
+            background: #007bff;
+            color: white;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 10px;
+            font-weight: bold;
+            transition: transform 0.2s, background 0.2s;
+        }
+        .link-card:hover {
+            background: #0056b3;
+            transform: translateY(-3px);
+        }
+        .link-card.secondary {
+            background: #6c757d;
+        }
+        .link-card.secondary:hover {
+            background: #495057;
+        }
+        .footer {
+            margin-top: 1.5rem;
+            font-size: 0.8rem;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Welcome</h2>
+    <p>Choose what do you want</p>
+
+    <a href="Presentation1.pptx" class="link-card">
+       Presentation
+    </a>
+
+    <a href="docmuntaion/doc.docx" class="link-card secondary">
+        Documentation
+    </a>
+</div>
+
+</body>
+</html>
